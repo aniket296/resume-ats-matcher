@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+build/
+dist/
+dist_installer/
+*.exe
+*.spec.bak
+.env
+Thumbs.db
+*.egg-info/
